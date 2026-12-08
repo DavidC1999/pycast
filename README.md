@@ -1,6 +1,6 @@
 # PyCast
 
-PyCast gives you a cast-like way to start and control online video on a media PC, although in does not actually cast or stream video from your phone. The media PC opens and plays the video itself in Firefox; your phone is a remote control and a convenient way to send it a video link.
+PyCast gives you a cast-like way to start and control online video on a media PC, although it does not actually cast or stream video from your phone. The media PC opens and plays the video itself in Firefox; your phone is a remote control and a convenient way to send it a video link.
 
 ## How It Works
 
